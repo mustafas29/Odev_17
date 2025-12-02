@@ -1,17 +1,17 @@
 package com.mustafasengul;
 
- /**
+/**
  * -----------------------------------------------------------------------------
  * CLASS NAME   : ${NAME}
  * AUTHOR       : Mustafa.Sengul
  * CREATED DATE : 2.12.2025
  * DESCRIPTION  : [Kısa açıklama yazılabilir]
  * -----------------------------------------------------------------------------
- * UPDATE LOG   : 
- *   - [TARİH] : [KULLANICI ADI] - [Yapılan değişiklik açıklaması]
+ * UPDATE LOG   :
+ * - [TARİH] : [KULLANICI ADI] - [Yapılan değişiklik açıklaması]
  * -----------------------------------------------------------------------------
  */
- 
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
